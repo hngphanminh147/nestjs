@@ -1,0 +1,1 @@
+export const CONTEXT_STORAGE_KEY = Symbol('CONTEXT_STORAGE_KEY');

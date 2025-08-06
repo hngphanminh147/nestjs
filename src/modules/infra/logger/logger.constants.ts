@@ -1,0 +1,3 @@
+export const LOGGER_BASE_KEY = Symbol('LOGGER_BASE_KEY');
+export const LOGGER_KEY = Symbol('LOGGER_KEY');
+export const WINSTON_LOGGER_TRANSPORT_KEY = Symbol('WINSTON_LOGGER_TRANSPORT_KEY');
