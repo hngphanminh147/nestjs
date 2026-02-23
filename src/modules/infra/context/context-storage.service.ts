@@ -6,6 +6,12 @@ import { IContextStorage } from './interfaces';
 export class ContextStorageService implements IContextStorage {
   constructor(private readonly cls: ClsService) {}
 
+  run<T>(callback: () => Promise<T>): Promise<T> {
+    return this.cls.run(() => {
+      return callback();
+    });
+  }
+
   get<T>(key: string): T | undefined {
     return this.cls.get(key);
   }

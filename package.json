@@ -26,6 +26,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@confluentinc/kafka-javascript": "^1.8.0",
     "@golevelup/ts-jest": "^0.7.0",
     "@nestjs/common": "^10.0.0",
     "@nestjs/config": "^3.1.1",
